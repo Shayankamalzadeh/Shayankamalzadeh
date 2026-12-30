@@ -1,17 +1,21 @@
 # Shayan Kamalzadeh
 
-Senior Software Engineer based in Italy, working mainly with .NET/C# on long-lived production software.
+.NET software engineer based in Italy. I have been building production
+systems since 2011 — port and shipping operations, capital markets,
+healthcare, ERP, and now engineering software at Cadmatic, where I work on
+Cadmatic Construction (WeldingBook) and plugins for Cadmatic Engineering.
 
-## What I do
+Some systems I have worked on:
 
-- Maintain and evolve existing production systems
-- Diagnose legacy behaviour and make changes safely
-- Use AI-assisted development with human review, tests and architectural judgment
+- A gate-operations module used by more than 400 container terminals
+- A caching layer for Sejam, Iran's capital-market platform, serving
+  40M+ clients at 800+ transactions per second
+- Backend APIs for a medical application used by 300+ representatives
 
-## Currently focused on
+**Stack:** C# · .NET · ASP.NET Core · Web API · EF Core · SQL ·
+Windows Forms · unit testing · Clean Architecture
 
-System design, modern .NET and AI engineering.
+MSc in Computer Engineering, University of Pavia (2024).
 
-## Public work
-
-Most of my production work lives in private company repositories. Public repositories here are selected experiments and university work, including [ACA](https://github.com/Shayankamalzadeh/ACA), a parallel-computing project on optimized matrix multiplication and inversion with MPI. They do not represent the full scope of my production work.
+[LinkedIn](https://www.linkedin.com/in/shayan-kamalzadeh) ·
+[Medium](https://medium.com/@shayankamalzadeh)
