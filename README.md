@@ -3,7 +3,8 @@
 .NET software engineer based in Italy. I have been building production
 systems since 2011 — port and shipping operations, capital markets,
 healthcare, ERP, and now engineering software at Cadmatic, where I work on
-Cadmatic Projects (TMS).
+Cadmatic Projects (TMS). Previously at Cadmatic I worked on Cadmatic
+Construction (WeldingBook) and plugins for Cadmatic Engineering.
 
 Some systems I have worked on:
 
